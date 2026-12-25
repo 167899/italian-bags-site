@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Оформлення — Vetrina</title>
+<meta name="description" content="Магазин брендових сумок з Італії">
+<link rel="preconnect" href="https://images.unsplash.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+<main id="main">
+<div class="wrap page"><h1>Оформлення замовлення</h1><div class="checkout"><form class="order" novalidate>
+<fieldset><legend>Отримувач</legend><label for="name">Ім’я та прізвище</label><input id="name" name="name" autocomplete="name" aria-describedby="name-error"><p class="error" id="name-error"></p><label for="phone">Телефон</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="067 123 45 67" aria-describedby="phone-error"><p class="error" id="phone-error"></p></fieldset>
+<fieldset><legend>Доставка Новою поштою</legend><label for="city">Місто</label><input id="city" name="city" autocomplete="address-level2" aria-describedby="city-error"><p class="error" id="city-error"></p><label for="branch">Відділення або поштомат</label><input id="branch" name="branch" autocomplete="off" aria-describedby="branch-error"><p class="error" id="branch-error"></p></fieldset>
+<fieldset><legend>Оплата</legend><label class="radio"><input type="radio" name="pay" value="cod" checked> При отриманні</label><label class="radio"><input type="radio" name="pay" value="card"> Карткою онлайн</label></fieldset>
+<button class="btn">Підтвердити замовлення</button></form><aside class="sum"></aside></div></div>
+</main>
+<script type="module" src="js/layout.js"></script>
+<script type="module" src="js/pages/checkout.js"></script>
+</body>
+</html>
