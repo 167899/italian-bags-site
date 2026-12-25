@@ -4,7 +4,7 @@ h1,h2,h3,.logo{font-family:Forum,serif;font-weight:400;line-height:1.05;color:va
 h2{font-size:clamp(38px,4.6vw,68px)}
 .top{position:absolute;inset:0 0 auto;z-index:4;display:flex;align-items:center;gap:32px;padding:22px clamp(20px,5vw,80px)}
 .logo{font-size:32px;text-decoration:none}
-nav{display:flex;gap:30px;margin-left:auto}nav a{text-decoration:none;padding:10px 0}nav a:hover{color:var(--light)}
+.top nav{display:flex;gap:30px;margin-left:auto}.top nav a{text-decoration:none;padding:10px 0}.top nav a:hover{color:var(--light)}
 .cart-btn{min-height:44px;color:var(--light)}
 .btn{min-height:58px;padding:0 30px;background:var(--light);color:var(--wine);font-weight:700;border-radius:4px}.btn:hover{background:#fff}
 .hero{position:relative;display:grid;grid-template-columns:5fr 7fr;align-items:center;min-height:min(100svh,960px);overflow:hidden;background:linear-gradient(#24030c,#4d0a1e 78%,#1c0209 78.2%,#2e0511)}
@@ -42,5 +42,5 @@ h1{font-size:clamp(46px,5.8vw,96px)}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;padding:48px clamp(20px,5vw,80px)}
 .cart-head h2{color:var(--wine)}.cart-checkout{border-radius:4px}
 @media (max-width:1000px){.grid{grid-template-columns:1fr 1fr}.picks{grid-template-columns:1fr}}
-@media (max-width:700px){nav{display:none}.cart-btn{margin-left:auto}.hero{grid-template-columns:1fr;min-height:0}.hero-text{padding:104px 20px 0}.hero-text>p{font-size:17px;margin:16px 0 24px}.stage{width:88%;margin:10px auto 64px}
+@media (max-width:700px){.top nav{display:none}.cart-btn{margin-left:auto}.hero{grid-template-columns:1fr;min-height:0}.hero-text{padding:104px 20px 0}.hero-text>p{font-size:17px;margin:16px 0 24px}.stage{width:88%;margin:10px auto 64px}
 .card-text{padding:26px 10px 0}.card h3{font-size:26px}.card p{font-size:14px}.card .price s{display:block}.service{grid-template-columns:1fr}}

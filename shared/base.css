@@ -28,3 +28,10 @@ s{opacity:.72;font-weight:400;font-size:.85em}
 .cart-checkout{width:100%;min-height:56px;background:var(--cart-accent);color:var(--cart-on);font-weight:600}
 .cart-note{margin-top:14px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.switcher{position:fixed;z-index:20;left:50%;bottom:calc(12px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;gap:4px;margin:0;padding:5px;background:#fff;border-radius:14px;box-shadow:0 6px 28px rgb(0 0 0/.32);font:600 15px/1 system-ui,sans-serif}
+.switcher a,.switcher a:hover{display:flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;color:#1d1420;text-decoration:none;white-space:nowrap}
+.switcher a:hover{background:#ece8ee}
+.switcher a[aria-current]{background:#1d1420;color:#fff}
+body .foot{padding-bottom:116px} /* место под панель */
+@media (max-width:400px){.switcher a{padding:0 12px}}

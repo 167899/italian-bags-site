@@ -1,6 +1,7 @@
 import { PRODUCTS, SERVICE, SHOP, findProduct } from '../shared/catalog.js';
 import { productImage } from '../shared/bag-art.js';
 import { mountCart } from '../shared/cart.js';
+import { mountSwitcher } from '../shared/switcher.js';
 import { mountListing, priceView, favButton } from '../shared/listing.js';
 
 const $ = (s) => document.querySelector(s);
@@ -35,6 +36,7 @@ $('.picks').innerHTML = PICKS.map(({ title, match }) => `<div class="pick"><h3>$
 $('.service').innerHTML = SERVICE.map((s) => `<div><h3>${s.title}</h3><p>${s.text}</p></div>`).join('');
 $('[data-phone]').textContent = SHOP.phone; $('[data-inst]').textContent = SHOP.instagram;
 
+mountSwitcher('v3');
 const cart = mountCart();
 mountListing({
   filters: $('.filters'), grid: $('.grid'), onRender: cart.refresh,
