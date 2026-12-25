@@ -40,11 +40,11 @@ input:not([type=checkbox],[type=radio]),select{height:50px;padding:0 14px;border
 .brands{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line)}.brands a{padding:34px 0;font-size:clamp(20px,2vw,29px);text-align:center}.brands a+a{border-left:1px solid var(--line)}
 .terms{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;padding-block:clamp(52px,6vw,88px)}.terms h2{font-size:18px;margin-bottom:6px}.terms p{color:var(--mute);margin-bottom:8px}.terms a{text-decoration:underline;text-underline-offset:4px}
 
-.card{position:relative}.card a:hover{text-decoration:none}.card a:hover .card-name{text-decoration:underline;text-underline-offset:4px}
+.card{position:relative}.card a:hover{text-decoration:none}
 .card-photo{display:block;position:relative;margin-bottom:12px}
 /* Второе фото: только там, где есть курсор; на телефоне не загружается */
 .card-photo img+img{display:none}
-@media (hover:hover){.card-photo img+img{display:block;position:absolute;inset:0;height:100%;opacity:0;transition:opacity .3s}.card:hover .card-photo img+img,.card a:focus-visible .card-photo img+img{opacity:1}.card:hover .card-photo{outline:1px solid #000}}
+@media (hover:hover){.card-photo img+img{display:block;position:absolute;inset:0;height:100%;opacity:0;transition:opacity .3s}.card:hover .card-photo img+img,.card a:focus-visible .card-photo img+img{opacity:1}}
 @media (prefers-reduced-motion:reduce){.card-photo img+img{transition:none}}
 .card-photo img{aspect-ratio:4/5;object-fit:cover}.card a>span:not(.card-photo){display:block}.card-brand{font-weight:600}.card-name{color:var(--mute)}.card .price{margin-top:4px}
 .flag{position:absolute;left:0;top:0;line-height:24px;background:#fff;padding:4px 10px;font-size:13px}
