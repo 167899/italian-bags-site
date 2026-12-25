@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Vetrina — сумки італійських брендів</title>
+<meta name="description" content="Брендові сумки з Італії з доставкою по Україні">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Onest:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../shared/base.css"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="./">Vetrina</a><nav aria-label="Головна навігація"><a href="#catalog">Каталог</a><a href="#offers">Добірки</a><a href="#service">Доставка</a></nav><button class="cart-btn" data-cart-open>Кошик <span data-count>0</span></button></header>
+<main>
+<section class="hero" aria-label="Сумка дня">
+  <h1>Італійські сумки, які задають колір усьому дню</h1>
+  <p class="giant" aria-hidden="true"></p>
+  <div class="hero-bag"></div>
+  <div class="hero-buy" aria-live="polite"></div>
+  <div class="swatches" role="group" aria-label="Оберіть колір"></div>
+</section>
+<section id="catalog" class="wrap"><div class="cat-head"><h2>Оберіть свій колір</h2><div class="filters" role="group" aria-label="Тип сумки"></div></div><div class="grid"></div></section>
+<section id="offers" class="offers"><div class="offer offer-a"><h2>Limone зараз дешевша на 3 200 ₴</h2><p>Лимонна крос-боді на щодень. Вміщує телефон, гаманець і ключі.</p><button class="btn" data-add="limone">Додати Limone в кошик</button><div data-bag="limone"></div></div>
+<div class="offer offer-b"><h2>На подарунок</h2><p>Запакуємо в коробку бренду, покладемо листівку з вашим текстом.</p><a class="btn" href="#catalog">Обрати подарунок</a><div data-bag="giulia"></div></div></section>
+<section id="service" class="wrap service"></section>
+</main>
+<footer class="foot"><p class="logo">Vetrina</p><p>Сумки італійських брендів з доставкою по Україні</p><p><span data-phone></span><br><span data-inst></span></p><p><a href="../">До вибору дизайну</a></p></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

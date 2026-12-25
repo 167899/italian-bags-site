@@ -1,0 +1,44 @@
+:root{--wall:#e8a33d;--wall-dark:#c97f22;--plaster:#f6cf86;--green:#17493c;--sky:#cfe5ee;--stone:#e9e7e1;--ink:#1b2b27;--cart-bg:#fff;--cart-ink:var(--ink);--cart-accent:var(--green);--cart-on:#fff}
+body{font:17px/1.55 Commissioner,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3,.logo{font-family:Oranienbaum,serif;font-weight:400;line-height:1.04}
+h2{font-size:clamp(40px,5vw,76px)}
+.top{display:flex;align-items:center;gap:32px;padding:14px clamp(20px,4vw,64px);background:var(--green);color:#fff}
+.logo{font-size:34px;text-decoration:none}
+nav{display:flex;gap:28px;margin:auto}nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.cart-btn{min-height:44px;padding:0 20px;border:1px solid #fff}.cart-btn:hover{background:#fff;color:var(--green)}
+.btn{min-height:50px;padding:0 24px;background:var(--green);color:#fff;font-weight:600}.btn:hover{background:#0c3329}
+.hero{position:relative;overflow:hidden;background:var(--wall)}
+/* Вечернее солнце: диагональная тень соседнего дома */
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(112deg,rgb(120 58 10/.42) 0 21%,transparent 21.2%);pointer-events:none}
+.shutters{display:grid;grid-template-columns:repeat(5,1fr);padding:0 clamp(20px,4vw,64px)}
+.shutters i{justify-self:center;width:min(118px,58%);height:72px;border:7px solid var(--plaster);border-top:0;
+ background:linear-gradient(90deg,transparent 48.5%,#0a2c23 48.5% 51.5%,transparent 51.5%),repeating-linear-gradient(#1f5f4e 0 6px,#123f33 6px 9px);box-shadow:10px 10px 0 rgb(120 58 10/.28)}
+.hero-text{position:relative;z-index:1;text-align:center;padding:26px 20px 28px;max-width:1000px;margin:auto}
+h1{font-size:clamp(42px,5.1vw,80px)}
+.hero-text p{max-width:50ch;margin:12px auto 0;font-size:18px;font-weight:500}
+.portico{position:relative;z-index:1;display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(12px,1.8vw,30px);padding:0 clamp(20px,4vw,64px)}
+.arch{display:flex;flex-direction:column;text-align:center}
+.niche{display:flex;align-items:end;width:100%;aspect-ratio:3/4.1;border-radius:50vw 50vw 0 0;border:clamp(8px,1vw,14px) solid var(--plaster);border-bottom:0;padding:0 5%;
+ background:radial-gradient(90% 60% at 50% 100%,#fff6df 0,transparent 100%),linear-gradient(100deg,#7a4312,#d48c36 45%,#b36c1d);box-shadow:inset 22px 12px 30px rgb(70 28 0/.5)}
+.niche .bag-wrap{width:100%;transition:transform .3s}.arch:hover .bag-wrap,.arch:focus-visible .bag-wrap{transform:translateY(-10px)}
+.tag{background:var(--plaster);padding:12px 4px 14px}.tag b{display:block;font:400 26px/1.1 Oranienbaum,serif}
+.pavement{height:64px;background:repeating-linear-gradient(90deg,#b9b3a6 0 118px,#8f897c 118px 120px);border-top:10px solid #d8d3c7}
+.service{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,64px);background:var(--sky);padding:52px clamp(20px,4vw,64px)}.service h3{font-size:30px;margin-bottom:8px}
+.wrap{padding:clamp(72px,8vw,128px) clamp(20px,4vw,64px)}
+.filters{display:flex;flex-wrap:wrap;gap:6px 30px;margin:20px 0 40px}
+.filters button{min-height:44px;border-bottom:3px solid transparent;font-size:18px}.filters button[aria-pressed=true]{border-color:var(--wall);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:56px clamp(16px,2vw,32px)}
+.card-pic{display:flex;align-items:end;aspect-ratio:4/4.7;border-radius:50vw 50vw 0 0;padding:0 9% 5%;background:linear-gradient(105deg,#cfccc3,var(--stone) 40%,#f7f6f2)}
+.card-title{display:flex;justify-content:space-between;align-items:center;margin-top:12px}.card h3{font-size:34px}
+.card .price{display:block;font-size:20px;font-weight:600;margin:8px 0 16px}.card .btn{width:100%}
+.offers{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6vw;background:var(--green);color:#fff;padding:0 clamp(20px,6vw,100px) 0 0}
+.offer-pic{align-self:stretch;display:flex;align-items:end;padding:60px 9% 40px;background:var(--wall)}
+.offers p{margin:22px 0 30px;max-width:48ch}.offers .btn{background:#fff;color:var(--green);margin-bottom:0}.offers>div:last-child{padding:64px 0}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;padding:52px clamp(20px,4vw,64px)}
+@media (max-width:1000px){.grid{grid-template-columns:1fr 1fr}}
+@media (max-width:700px){nav{display:none}.cart-btn{margin-left:auto}.shutters{grid-template-columns:repeat(3,1fr)}.shutters i:nth-child(n+4){display:none}.shutters i{height:64px}
+.hero-text{padding:28px 20px}.hero-text p{font-size:17px}
+.portico{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.arch{flex:0 0 62%;scroll-snap-align:center}.hero::after{opacity:.6}
+.service,.offers{grid-template-columns:1fr}.offers{padding:0}.offers>div:last-child{padding:12px 20px 56px}.offer-pic{padding:40px 14% 30px}
+.grid{gap:36px 14px}.card h3{font-size:27px}.card p{font-size:14px}.card .price{font-size:17px}.card .btn{padding:0 6px;font-size:15px}}
+.size{white-space:nowrap}
