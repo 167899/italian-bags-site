@@ -28,6 +28,7 @@ document.addEventListener('click', ({ target }) => {
   else b.closest('dialog').close();
 });
 
+const badge = (n) => n ? `(${n})` : '';
 export const paintHearts = () => document.querySelectorAll('[data-fav]').forEach((b) => b.setAttribute('aria-pressed', favorites.has(b.dataset.fav)));
-favorites.onChange(() => { $('[data-fav-count]').textContent = favorites.count || ''; paintHearts(); });
-cart.onChange(() => { $('[data-cart-count]').textContent = cart.count || ''; });
+favorites.onChange(() => { $('[data-fav-count]').textContent = badge(favorites.count); paintHearts(); });
+cart.onChange(() => { $('[data-cart-count]').textContent = badge(cart.count); });
